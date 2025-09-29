@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Info</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      background: #f5f5f5; 
+      display: flex; 
+      justify-content: center; 
+      align-items: center; 
+      height: 100vh; 
+    }
+    .card { 
+      background: #fff; 
+      padding: 20px; 
+      border-radius: 10px; 
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2); 
+      width: 300px; 
+      text-align: center; 
+    }
+    .card img { 
+      width: 120px; 
+      height: 120px; 
+      border-radius: 8px; 
+      margin-bottom: 10px; 
+    }
+    .card h2 { margin: 10px 0; }
+    .card p { margin: 5px 0; font-size: 16px; }
+    .status { 
+      color: green; 
+      font-weight: bold; 
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img src="student_photo.jpg" alt="Student Photo">
+    <h2>MD Rasel Monna</h2>
+    <p><b>Reg No:</b> 2021715741</p>
+    <p class="status">✅ Current Student</p>
+  </div>
+</body>
+</html>
